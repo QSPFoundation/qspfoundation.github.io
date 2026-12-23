@@ -76,6 +76,7 @@ rand([#число])
 
 ## Документация по QSP вне этой вики {#dokumentacija_po_qsp_vne_ehtoj_viki}
 
+- [Быстрый старт в QSP](https://qsp.org/articles/32-bystryi-start-v-qsp)
 - [Учебник по созданию игр в редакторе QGen](https://qsp.org/index.php?option=com_content&task=view&id=59&Itemid=56)
 - [Канал на YouTube, посвящённый написанию игр на QSP](https://www.youtube.com/c/aleksversus)
 - [Раздел “Разработка игр”](https://qsp.org/articles/5-razrabotka-igr)
